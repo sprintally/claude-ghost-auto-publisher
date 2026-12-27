@@ -1,0 +1,16 @@
+{
+  "name": "claude-ghost-auto-publisher",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Research-assisted Claude article drafting for Ghost CMS",
+  "type": "module",
+  "scripts": {"start":"node server.js", "check":"node --check server.js"},
+  "engines": {"node": ">=22"},
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.80.0",
+    "better-sqlite3": "^12.4.1",
+    "dotenv": "^16.4.7",
+    "express": "^5.1.0",
+    "node-cron": "^4.2.1"
+  }
+}
